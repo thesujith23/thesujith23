@@ -1,152 +1,163 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,6,20&height=240&section=header&text=SUJITH%20S&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Builder%20%C2%B7%20Design-minded%20Coder&descSize=18&descAlignY=60" width="100%"/>
-
-<a href="https://github.com/thesujith23">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=%3E+building+things+for+the+web+%E2%9A%A1;%3E+shipping+AI+%26+voice+agent+experiences+%F0%9F%8E%99%EF%B8%8F;%3E+turning+Figma+frames+into+real+products+%F0%9F%8E%A8;%3E+always+learning+something+new+%F0%9F%8C%B1" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<a href="https://portfolio-sujiii.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-6C63FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/sujith-s-1173b9275/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:sujith7344@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://instagram.com/_thesujith23"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-
-<img src="https://visitcount.itsvg.in/api?id=thesujith23&icon=0&color=0" alt="visitors"/>
-
-</div>
-
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" xmlns:c2pa="http://c2pa.org/manifest">
-<defs>
+"""build.py - generates the 3 animated SVGs for the profile README.
+Usage:  python build.py   ->  creates assets/about.svg, assets/currently.svg, assets/stack.svg
+"""
+import os, random
+os.makedirs("assets", exist_ok=True)
+random.seed(7)
+F = "'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace"
+SANS = "'Segoe UI','Inter',Helvetica,Arial,sans-serif"
+DEFS = '''<defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1033"/></linearGradient>
 <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6C63FF"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
-</defs>
-<rect x="1" y="1" width="898" height="328" rx="16" fill="url(#bg)" stroke="url(#acc)" stroke-width="2"/>
-<rect x="1" y="1" width="898" height="40" rx="16" fill="#ffffff" fill-opacity="0.05"/>
-<circle cx="28" cy="21" r="6" fill="#FF5F56"/>
-<circle cx="50" cy="21" r="6" fill="#FFBD2E"/>
-<circle cx="72" cy="21" r="6" fill="#27C93F"/>
-<text x="450.0" y="26" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" fill="#8b949e">sujith@portfolio: ~/about</text>
-<circle cx="790" cy="110" r="60" fill="#6C63FF" opacity="0.10"><animate attributeName="cy" values="110;92;110" dur="7s" repeatCount="indefinite"/></circle>
-<circle cx="840" cy="250" r="45" fill="#F472B6" opacity="0.10"><animate attributeName="cy" values="250;232;250" dur="9s" repeatCount="indefinite"/></circle>
-<clipPath id="c0"><rect x="30" y="58" width="0" height="26"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0" keyTimes="0.0000;0.1250;0.2500;0.3750;0.5000;0.6250;0.7500;0.8750;1.0000" calcMode="discrete" begin="0.60s" dur="0.50s" fill="freeze"/></rect></clipPath>
-<text x="30" y="76" clip-path="url(#c0)" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="400" fill="#A78BFA" xml:space="preserve">$ whoami</text>
-<clipPath id="c1"><rect x="30" y="84" width="0" height="26"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;225.0;234.0;243.0;252.0;261.0;270.0;279.0;288.0;297.0" keyTimes="0.0000;0.0303;0.0606;0.0909;0.1212;0.1515;0.1818;0.2121;0.2424;0.2727;0.3030;0.3333;0.3636;0.3939;0.4242;0.4545;0.4848;0.5152;0.5455;0.5758;0.6061;0.6364;0.6667;0.6970;0.7273;0.7576;0.7879;0.8182;0.8485;0.8788;0.9091;0.9394;0.9697;1.0000" calcMode="discrete" begin="1.45s" dur="1.48s" fill="freeze"/></rect></clipPath>
-<text x="30" y="102" clip-path="url(#c1)" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#E6EDF3" xml:space="preserve">Sujith S  —  Full-Stack Developer</text>
-<clipPath id="c2"><rect x="30" y="116" width="0" height="26"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0" keyTimes="0.0000;0.0556;0.1111;0.1667;0.2222;0.2778;0.3333;0.3889;0.4444;0.5000;0.5556;0.6111;0.6667;0.7222;0.7778;0.8333;0.8889;0.9444;1.0000" calcMode="discrete" begin="3.29s" dur="0.81s" fill="freeze"/></rect></clipPath>
-<text x="30" y="134" clip-path="url(#c2)" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="400" fill="#A78BFA" xml:space="preserve">$ cat location.txt</text>
-<clipPath id="c3"><rect x="30" y="142" width="0" height="26"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;225.0;234.0;243.0;252.0;261.0" keyTimes="0.0000;0.0345;0.0690;0.1034;0.1379;0.1724;0.2069;0.2414;0.2759;0.3103;0.3448;0.3793;0.4138;0.4483;0.4828;0.5172;0.5517;0.5862;0.6207;0.6552;0.6897;0.7241;0.7586;0.7931;0.8276;0.8621;0.8966;0.9310;0.9655;1.0000" calcMode="discrete" begin="4.45s" dur="1.30s" fill="freeze"/></rect></clipPath>
-<text x="30" y="160" clip-path="url(#c3)" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="400" fill="#E6EDF3" xml:space="preserve">India  ·  open to remote work</text>
-<clipPath id="c4"><rect x="30" y="174" width="0" height="26"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0" keyTimes="0.0000;0.0526;0.1053;0.1579;0.2105;0.2632;0.3158;0.3684;0.4211;0.4737;0.5263;0.5789;0.6316;0.6842;0.7368;0.7895;0.8421;0.8947;0.9474;1.0000" calcMode="discrete" begin="6.10s" dur="0.85s" fill="freeze"/></rect></clipPath>
-<text x="30" y="192" clip-path="url(#c4)" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="400" fill="#A78BFA" xml:space="preserve">$ cat education.txt</text>
-<clipPath id="c5"><rect x="30" y="200" width="0" height="26"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;225.0;234.0;243.0;252.0;261.0;270.0;279.0;288.0;297.0;306.0;315.0;324.0;333.0;342.0;351.0;360.0;369.0;378.0;387.0;396.0;405.0;414.0;423.0;432.0;441.0;450.0;459.0;468.0;477.0;486.0;495.0;504.0;513.0;522.0;531.0;540.0;549.0;558.0" keyTimes="0.0000;0.0161;0.0323;0.0484;0.0645;0.0806;0.0968;0.1129;0.1290;0.1452;0.1613;0.1774;0.1935;0.2097;0.2258;0.2419;0.2581;0.2742;0.2903;0.3065;0.3226;0.3387;0.3548;0.3710;0.3871;0.4032;0.4194;0.4355;0.4516;0.4677;0.4839;0.5000;0.5161;0.5323;0.5484;0.5645;0.5806;0.5968;0.6129;0.6290;0.6452;0.6613;0.6774;0.6935;0.7097;0.7258;0.7419;0.7581;0.7742;0.7903;0.8065;0.8226;0.8387;0.8548;0.8710;0.8871;0.9032;0.9194;0.9355;0.9516;0.9677;0.9839;1.0000" calcMode="discrete" begin="7.30s" dur="2.79s" fill="freeze"/></rect></clipPath>
-<text x="30" y="218" clip-path="url(#c5)" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="400" fill="#E6EDF3" xml:space="preserve">MCA  ·  NMAM Institute of Technology, Nitte University  (2025)</text>
-<clipPath id="c6"><rect x="30" y="232" width="0" height="26"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0" keyTimes="0.0000;0.0667;0.1333;0.2000;0.2667;0.3333;0.4000;0.4667;0.5333;0.6000;0.6667;0.7333;0.8000;0.8667;0.9333;1.0000" calcMode="discrete" begin="10.45s" dur="0.67s" fill="freeze"/></rect></clipPath>
-<text x="30" y="250" clip-path="url(#c6)" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="400" fill="#A78BFA" xml:space="preserve">$ echo $PASSION</text>
-<clipPath id="c7"><rect x="30" y="258" width="0" height="26"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;225.0;234.0;243.0;252.0;261.0;270.0;279.0;288.0;297.0;306.0;315.0;324.0;333.0;342.0;351.0;360.0;369.0;378.0;387.0;396.0;405.0;414.0;423.0;432.0;441.0;450.0" keyTimes="0.0000;0.0200;0.0400;0.0600;0.0800;0.1000;0.1200;0.1400;0.1600;0.1800;0.2000;0.2200;0.2400;0.2600;0.2800;0.3000;0.3200;0.3400;0.3600;0.3800;0.4000;0.4200;0.4400;0.4600;0.4800;0.5000;0.5200;0.5400;0.5600;0.5800;0.6000;0.6200;0.6400;0.6600;0.6800;0.7000;0.7200;0.7400;0.7600;0.7800;0.8000;0.8200;0.8400;0.8600;0.8800;0.9000;0.9200;0.9400;0.9600;0.9800;1.0000" calcMode="discrete" begin="11.47s" dur="2.25s" fill="freeze"/></rect></clipPath>
-<text x="30" y="276" clip-path="url(#c7)" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="400" fill="#E6EDF3" xml:space="preserve">design + code + AI  =  products people enjoy using</text>
-<clipPath id="c8"><rect x="30" y="290" width="0" height="26"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0" keyTimes="0.0000;0.0500;0.1000;0.1500;0.2000;0.2500;0.3000;0.3500;0.4000;0.4500;0.5000;0.5500;0.6000;0.6500;0.7000;0.7500;0.8000;0.8500;0.9000;0.9500;1.0000" calcMode="discrete" begin="14.07s" dur="0.90s" fill="freeze"/></rect></clipPath>
-<text x="30" y="308" clip-path="url(#c8)" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="400" fill="#A78BFA" xml:space="preserve">$ cat lookingfor.txt</text>
-<clipPath id="c9"><rect x="30" y="316" width="0" height="26"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;225.0;234.0;243.0;252.0;261.0;270.0;279.0;288.0;297.0;306.0;315.0;324.0;333.0;342.0;351.0;360.0;369.0" keyTimes="0.0000;0.0244;0.0488;0.0732;0.0976;0.1220;0.1463;0.1707;0.1951;0.2195;0.2439;0.2683;0.2927;0.3171;0.3415;0.3659;0.3902;0.4146;0.4390;0.4634;0.4878;0.5122;0.5366;0.5610;0.5854;0.6098;0.6341;0.6585;0.6829;0.7073;0.7317;0.7561;0.7805;0.8049;0.8293;0.8537;0.8780;0.9024;0.9268;0.9512;0.9756;1.0000" calcMode="discrete" begin="15.32s" dur="1.84s" fill="freeze"/></rect></clipPath>
-<text x="30" y="334" clip-path="url(#c9)" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="400" fill="#E6EDF3" xml:space="preserve">collabs on MERN + AI projects  →  say hi!</text>
-<rect x="403.0" y="320" width="9" height="18" fill="#F472B6" opacity="0"><animate attributeName="opacity" values="1;0;1" dur="1s" begin="17.16s" repeatCount="indefinite"/></rect>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0MWY3ZmI2Yy0yM2U5LTQyNzktYWJiNy0wM2NhOTg2MGIyMWMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGx19ACLL41tMtfIMwr+c9kAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxOTM1ZjhiZS1lZGJmLTQ1OTAtODNhNy04MWQ5OTllOTQ0ODFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNopLXykmWQLJDFXLhKA3AVFAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg3x5GZBq8/oJ+PIwlddgigfGe/qrkCOcHtfPp6leAqHCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHF4k6kvUg1QgTbs05xQp+8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICfoeR6AbuKw6AYWAhIC+MCoNzA+Vdlzx00wVUdAIYWDZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GST/Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQxZjdmYjZjLTIzZTktNDI3OS1hYmI3LTAzY2E5ODYwYjIxYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQyZmVlZTVkLTc0NzEtNGIyYS1iYWU2LWJhNDM0ZDIzYTA4MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDfHkZkGrz+gn48jCV12CKB8Z7+quQI5we18+nqV4CocKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggruYDJhPH4ntNYYXgnhE8p8Xu3zMEnW+skxDbHHXgMWWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggD3t/fH2VT8gesRYpmsEp54ima/nGMXE6oH1nSgQwptB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBhSzJ66TIfLuXBszvg3hfERhWEiLnE26L1TtyBxoW/w43V4AUVbOhNbm6wYzfgRyLI25z2X9FcHl4bcqySRZc0=</c2pa:manifest></metadata></svg>
+</defs>'''
 
-## ⚡ Currently
+# ---------- ABOUT (terminal) ----------
+W,H=900,330
+lines=[("$ whoami","p"),("Sujith S  —  Full-Stack Developer","o"),
+("$ cat location.txt","p"),("India  ·  open to remote work","o"),
+("$ cat education.txt","p"),("MCA  ·  NMAM Institute of Technology, Nitte University  (2025)","o"),
+("$ echo $PASSION","p"),("design + code + AI  =  products people enjoy using","o"),
+("$ cat lookingfor.txt","p"),("collabs on MERN + AI projects  →  say hi!","o")]
+cw=9.0
+out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',DEFS]
+out.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="url(#bg)" stroke="url(#acc)" stroke-width="2"/>')
+out.append(f'<rect x="1" y="1" width="{W-2}" height="40" rx="16" fill="#ffffff" fill-opacity="0.05"/>')
+for i,c in enumerate(["#FF5F56","#FFBD2E","#27C93F"]):
+    out.append(f'<circle cx="{28+i*22}" cy="21" r="6" fill="{c}"/>')
+out.append(f'<text x="{W/2}" y="26" text-anchor="middle" font-family="{F}" font-size="13" fill="#8b949e">sujith@portfolio: ~/about</text>')
+for cx,cy,r,col,d in [(790,110,60,"#6C63FF",7),(840,250,45,"#F472B6",9)]:
+    out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{col}" opacity="0.10"><animate attributeName="cy" values="{cy};{cy-18};{cy}" dur="{d}s" repeatCount="indefinite"/></circle>')
+t=0.6; y=76; ly=26
+last=None
+for i,(txt,k) in enumerate(lines):
+    col="#A78BFA" if k=="p" else "#E6EDF3"
+    wpx=len(txt)*cw+6
+    n=len(txt)
+    dur=max(0.5,n*0.045)
+    vals=";".join(f"{min(wpx,j*cw):.1f}" for j in range(n+1))
+    kt=";".join(f"{j/n:.4f}" for j in range(n+1))
+    cid=f"c{i}"
+    out.append(f'<clipPath id="{cid}"><rect x="30" y="{y-18}" width="0" height="26"><animate attributeName="width" values="{vals}" keyTimes="{kt}" calcMode="discrete" begin="{t:.2f}s" dur="{dur:.2f}s" fill="freeze"/></rect></clipPath>')
+    esc=txt.replace("&","&amp;")
+    wt="700" if k=="o" and i==1 else "400"
+    out.append(f'<text x="30" y="{y}" clip-path="url(#{cid})" font-family="{F}" font-size="15" font-weight="{wt}" fill="{col}" xml:space="preserve">{esc}</text>')
+    last=(30+len(txt)*cw+4,y-14,t+dur)
+    t+=dur+0.35; y+=ly+ (6 if k=="o" else 0)
+cx,cy,ct=last
+out.append(f'<rect x="{cx:.1f}" y="{cy}" width="9" height="18" fill="#F472B6" opacity="0"><animate attributeName="opacity" values="1;0;1" dur="1s" begin="{ct:.2f}s" repeatCount="indefinite"/></rect>')
+out.append('</svg>')
+open("assets/about.svg","w",encoding="utf-8").write("\n".join(out))
 
-| | |
-|---|---|
-| 🔭 **Building** | Full-stack apps with **Next.js, React & Node.js**, plus real-time **AI voice** features |
-| 🌱 **Learning** | **ML integration** & advanced Next.js patterns |
-| 👯 **Collaborating** | Open to **MERN + AI** projects, say hi! |
-| 💬 **Ask me about** | React · Next.js · REST APIs · UI engineering |
-| 📫 **Reach me** | [sujith7344@gmail.com](mailto:sujith7344@gmail.com) |
 
-<br/>
+# ================= CURRENTLY: AI LAB =================
+W,H=900,410
+o=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',DEFS]
+o.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="url(#bg)" stroke="url(#acc)" stroke-width="2"/>')
+# header text
+o.append(f'<text x="32" y="46" font-family="{F}" font-size="13" letter-spacing="3" fill="#A78BFA">// CURRENTLY</text>')
+o.append(f'<text x="32" y="86" font-family="{SANS}" font-size="30" font-weight="800" fill="#F0F6FC">Training on <tspan fill="url(#acc)">AI</tspan><animate attributeName="opacity" values="0;1" dur="1s" fill="freeze"/></text>')
+o.append(f'<text x="32" y="112" font-family="{F}" font-size="13" fill="#8b949e">building and learning, one model at a time</text>')
+# neural net
+layers=[(470,3),(580,5),(690,5),(800,3)]
+pts=[]
+for x,n in layers:
+    top,bot=26,104
+    ys=[ (top+bot)/2 ] if n==1 else [top+(bot-top)*i/(n-1) for i in range(n)]
+    pts.append([(x,y) for y in ys])
+edges=[]
+for a in range(len(pts)-1):
+    for p in pts[a]:
+        for q in pts[a+1]:
+            edges.append((p,q)); o.append(f'<line x1="{p[0]}" y1="{p[1]:.1f}" x2="{q[0]}" y2="{q[1]:.1f}" stroke="#6C63FF" stroke-opacity="0.22" stroke-width="1"/>')
+for (p,q) in random.sample(edges,16):
+    d=random.uniform(1.8,3.2); b=random.uniform(0,3)
+    col=random.choice(["#F472B6","#A78BFA","#61DAFB"])
+    o.append(f'<circle r="3" fill="{col}" opacity="0"><animate attributeName="cx" values="{p[0]};{q[0]}" dur="{d:.2f}s" begin="{b:.2f}s" repeatCount="indefinite"/><animate attributeName="cy" values="{p[1]:.1f};{q[1]:.1f}" dur="{d:.2f}s" begin="{b:.2f}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="{d:.2f}s" begin="{b:.2f}s" repeatCount="indefinite"/></circle>')
+for li,l in enumerate(pts):
+    for ni,(x,y) in enumerate(l):
+        c="#F472B6" if li in(0,3) else "#A78BFA"
+        o.append(f'<circle cx="{x}" cy="{y:.1f}" r="6" fill="#0d1117" stroke="{c}" stroke-width="2"><animate attributeName="r" values="5;7.5;5" dur="{2+0.3*ni}s" begin="{0.4*li}s" repeatCount="indefinite"/></circle>')
+o.append(f'<text x="470" y="124" text-anchor="middle" font-family="{F}" font-size="10" fill="#8b949e">input</text><text x="800" y="124" text-anchor="middle" font-family="{F}" font-size="10" fill="#8b949e">output</text>')
 
-## 🛠️ Tech Arsenal
+def panel(x,y,w,h,col,title,tag):
+    s=f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="{col}" fill-opacity="0.07" stroke="{col}" stroke-opacity="0.45"/>'
+    s+=f'<circle cx="{x+26}" cy="{y+28}" r="10" fill="{col}" opacity="0.3"><animate attributeName="r" values="6;13;6" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite"/></circle><circle cx="{x+26}" cy="{y+28}" r="5" fill="{col}"/>'
+    s+=f'<text x="{x+44}" y="{y+33}" font-family="{F}" font-size="13" letter-spacing="3" font-weight="700" fill="{col}">{title}</text>'
+    s+=f'<text x="{x+w-20}" y="{y+33}" text-anchor="end" font-family="{F}" font-size="11" fill="#8b949e">{tag}</text>'
+    return s
+PY=146; PH=244
+# BUILDING
+bx=24; bw=414; col="#6C63FF"
+o.append(panel(bx,PY,bw,PH,col,"BUILDING","$ ./ship --ai"))
+items=[("AI voice agents","real-time STT → LLM → TTS pipelines"),
+       ("LLM-powered web apps","Next.js + React front ends on AI APIs"),
+       ("ML-integrated products","models wired into real, usable UIs")]
+for i,(t,d) in enumerate(items):
+    yy=PY+62+i*58; b=0.3+i*0.5
+    o.append(f'<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="{b}s" fill="freeze"/>')
+    o.append(f'<rect x="{bx+18}" y="{yy-8}" width="{bw-36}" height="48" rx="10" fill="#ffffff" fill-opacity="0.04"/>')
+    cx=bx+44; cy=yy+16
+    o.append(f'<circle cx="{cx}" cy="{cy}" r="13" fill="none" stroke="{col}" stroke-opacity="0.25" stroke-width="3"/>')
+    o.append(f'<circle cx="{cx}" cy="{cy}" r="13" fill="none" stroke="{col}" stroke-width="3" stroke-linecap="round" stroke-dasharray="20 62"><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="{1.6+i*0.3}s" repeatCount="indefinite"/></circle>')
+    o.append(f'<text x="{bx+72}" y="{yy+12}" font-family="{SANS}" font-size="16" font-weight="700" fill="#F0F6FC">{t}</text>')
+    o.append(f'<text x="{bx+72}" y="{yy+31}" font-family="{F}" font-size="11.5" fill="#8b949e">{d}</text></g>')
+# LEARNING
+lx=462; lw=414; col2="#F472B6"
+o.append(panel(lx,PY,lw,PH,col2,"LEARNING","$ python train.py"))
+learn=[("LLMs &amp; prompt engineering",0.72),("AI agents &amp; tool use",0.55),("RAG &amp; vector search",0.4),("ML with Python &amp; TensorFlow",0.62)]
+for i,(t,p) in enumerate(learn):
+    yy=PY+60+i*44
+    o.append(f'<text x="{lx+24}" y="{yy+8}" font-family="{SANS}" font-size="14" font-weight="600" fill="#F0F6FC">{t}</text>')
+    o.append(f'<text x="{lx+lw-24}" y="{yy+8}" text-anchor="end" font-family="{F}" font-size="11" fill="{col2}">epoch {i+3}</text>')
+    bw2=lw-48; fill=bw2*p; dur=7+i*1.1
+    o.append(f'<rect x="{lx+24}" y="{yy+16}" width="{bw2}" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>')
+    o.append(f'<rect x="{lx+24}" y="{yy+16}" width="0" height="8" rx="4" fill="url(#acc)"><animate attributeName="width" values="0;{fill:.0f};{fill:.0f};{fill:.0f}" keyTimes="0;0.35;0.9;1" dur="{dur}s" repeatCount="indefinite"/></rect>')
+    o.append(f'<circle cx="{lx+24}" cy="{yy+20}" r="5" fill="#fff" opacity="0"><animate attributeName="cx" values="{lx+24};{lx+24+fill:.0f};{lx+24+fill:.0f};{lx+24+fill:.0f}" keyTimes="0;0.35;0.9;1" dur="{dur}s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0.4;0" keyTimes="0;0.35;0.9;1" dur="{dur}s" repeatCount="indefinite"/></circle>')
+o.append('</svg>')
+open("assets/currently.svg","w",encoding="utf-8").write("\n".join(o))
 
-<div align="center">
 
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vite,figma&theme=dark" /><br/><br/>
+# ================= TECH STACK =================
+W,H=900,634
+tiles=[
+ ("AI & LLM","#F472B6",24,62,548,170,["LLM Integration","RAG Pipelines","FAISS","OpenRouter","Claude","MCP","Agent Skills","Prompt Engineering","Plan Mode"]),
+ ("VOICE AI","#A78BFA",588,62,288,170,["Pipecat","LiveKit SDK","Retell AI","STT","TTS","STS"]),
+ ("FRONTEND","#61DAFB",24,248,273,212,["React.js","Next.js","HTML5","CSS3","Tailwind CSS"]),
+ ("BACKEND","#4ADE80",313,248,273,212,["Node.js","Express.js","FastAPI","Flask",".NET","REST APIs","WebSockets","Socket.IO","JWT Auth"]),
+ ("DATA & CLOUD","#FBBF24",602,248,274,212,["MongoDB","MySQL","SQL Server","Supabase","Xano"]),
+ ("LANGUAGES","#FB923C",24,476,273,132,["Python","JavaScript","Java","C#"]),
+ ("TOOLS","#94A3B8",313,476,563,132,["Git","GitHub","CI/CD","Vercel","Render","Razorpay","Recharts","Codex CLI","Plivo"]),
+]
+o=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">']
+o.append('''<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1033"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6C63FF"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+</defs>''')
+o.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="url(#bg)" stroke="url(#acc)" stroke-width="2"/>')
+o.append(f'<text x="28" y="40" font-family="{F}" font-size="15" font-weight="700" fill="#E6EDF3">&lt;TechStack /&gt;</text>')
+o.append(f'<circle cx="{W-34}" cy="35" r="4" fill="#27C93F"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="{W-46}" y="40" text-anchor="end" font-family="{F}" font-size="12" fill="#8b949e">all systems running</text>')
+gi=0
+for ti,(title,col,x,y,w,h,items) in enumerate(tiles):
+    cid=f"t{ti}"; t=title.replace("&","&amp;")
+    o.append(f'<clipPath id="{cid}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14"/></clipPath>')
+    o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="{col}" fill-opacity="0.07" stroke="{col}" stroke-opacity="0.4"/>')
+    o.append(f'<g clip-path="url(#{cid})"><rect x="{x-140}" y="{y-10}" width="70" height="{h+20}" fill="#fff" opacity="0.06" transform="skewX(-20)"><animate attributeName="x" values="{x-140};{x+w+160}" dur="{6+ti*0.7:.1f}s" begin="{ti*0.9}s" repeatCount="indefinite"/></rect></g>')
+    o.append(f'<circle cx="{x+24}" cy="{y+26}" r="8" fill="{col}" opacity="0.3"><animate attributeName="r" values="5;11;5" dur="2s" begin="{ti*0.3}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0;0.5" dur="2s" begin="{ti*0.3}s" repeatCount="indefinite"/></circle><circle cx="{x+24}" cy="{y+26}" r="4" fill="{col}"/>')
+    o.append(f'<text x="{x+40}" y="{y+31}" font-family="{F}" font-size="12.5" letter-spacing="2.5" font-weight="700" fill="{col}">{t}</text>')
+    o.append(f'<text x="{x+w-18}" y="{y+31}" text-anchor="end" font-family="{F}" font-size="12" fill="{col}" opacity="0.7">{len(items):02d}</text>')
+    px=x+18; py=y+52; right=x+w-18
+    for k,it in enumerate(items):
+        pw=len(it)*7.6+26
+        if px+pw>right: px=x+18; py+=38
+        e=it.replace("&","&amp;")
+        d=1.6+k*0.5%1.2
+        o.append(f'<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="{0.2+gi*0.07:.2f}s" fill="freeze"/>')
+        o.append(f'<g transform="translate({px:.1f},{py})"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="{3+(gi%5)*0.5:.1f}s" begin="{(gi%7)*0.4:.1f}s" repeatCount="indefinite"/>')
+        o.append(f'<rect width="{pw:.1f}" height="28" rx="14" fill="{col}" fill-opacity="0.12" stroke="{col}" stroke-opacity="0.45"><animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="5s" begin="{(gi*0.35)%5:.2f}s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.12;0.3;0.12" dur="5s" begin="{(gi*0.35)%5:.2f}s" repeatCount="indefinite"/></rect>')
+        o.append(f'<text x="{pw/2:.1f}" y="18.5" text-anchor="middle" font-family="{SANS}" font-size="13" font-weight="600" fill="#F0F6FC">{e}</text></g></g></g>')
+        px+=pw+8; gi+=1
+    if py+28>y+h-10: print("OVERFLOW",title,py+28,y+h)
+o.append('</svg>')
+open("assets/stack.svg","w",encoding="utf-8").write("\n".join(o))
 
-**Backend & Databases**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,mongodb,mysql&theme=dark" /><br/><br/>
-
-**AI / ML & Data**<br/>
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv,pandas,numpy&theme=dark" /><br/><br/>
-
-**Tools & Creative**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,blender,framer,canva&theme=dark" />
-
-</div>
-
-<br/>
-
-## 🧩 How I Work
-
-```mermaid
-flowchart LR
-    A[💡 Idea] --> B[🎨 Design in Figma]
-    B --> C[⚛️ Build with React / Next.js]
-    C --> D[🔌 Wire up APIs & AI]
-    D --> E[🚀 Ship]
-    E --> A
-```
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=thesujith23&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thesujith23&theme=radical&hide_border=true&layout=compact&bg_color=0d1117" />
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=thesujith23&theme=radical&hide_border=true&background=0d1117" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thesujith23&theme=react-dark&hide_border=true&bg_color=0d1117&color=a78bfa&line=6c63ff&point=ffffff" width="100%"/>
-
-</div>
-
-<br/>
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=thesujith23&theme=onedark&no-frame=true&no-bg=true&margin-w=8" />
-
-</div>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thesujith23/thesujith23/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thesujith23/thesujith23/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/thesujith23/thesujith23/output/github-contribution-grid-snake.svg" />
-</picture>
-</div>
-
-<br/>
-
-<div align="center">
-
-### ✍️ Dev Wisdom
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-
-<br/>
-
-**Got an idea? Let's build it together.** 🚀
-
-<a href="mailto:sujith7344@gmail.com"><img src="https://img.shields.io/badge/LET'S%20TALK-6C63FF?style=for-the-badge&logo=maildotru&logoColor=white"/></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,6,20&height=120&section=footer" width="100%"/>
-
-</div>
+print("done: assets/about.svg, assets/currently.svg, assets/stack.svg")
