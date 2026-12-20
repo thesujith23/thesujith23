@@ -1,56 +1,138 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%20There,%20I'm%20Sujiii%20%F0%9F%91%8B&fontSize=38&fontColor=fff&animation=fadeIn&fontAlignY=35" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,6,20&height=240&section=header&text=SUJITH%20S&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Builder%20%C2%B7%20Design-minded%20Coder&descSize=18&descAlignY=60" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=6C63FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI+%26+ML+Integrations;Always+Learning+Something+New" alt="Typing SVG" />
+<a href="https://github.com/thesujith23">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=%3E+building+things+for+the+web+%E2%9A%A1;%3E+shipping+AI+%26+voice+agent+experiences+%F0%9F%8E%99%EF%B8%8F;%3E+turning+Figma+frames+into+real+products+%F0%9F%8E%A8;%3E+always+learning+something+new+%F0%9F%8C%B1" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<a href="https://portfolio-sujiii.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-6C63FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/sujith-s-1173b9275/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:sujith7344@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://instagram.com/_thesujith23"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+
+<img src="https://visitcount.itsvg.in/api?id=thesujith23&icon=0&color=0" alt="visitors"/>
 
 </div>
 
-# 💫 About Me:
-- 🔭 Working on full-stack web apps (Next.js, React, Node.js)
-- 🌱 Learning Next.js & ML integration
-- 👯 Open to collaborating on MERN & AI projects
-- 💬 Ask me about React, Next.js, REST APIs
-- 📫 Reach me: sujith7344@gmail.com
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I enjoy bringing design and code together.
-- 💼 Portfolio: http://portfolio-sujiii.vercel.app/
+<br/>
 
-  
+## `~/about-me`
 
-  
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_thesujith23) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujith-s-1173b9275/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sujith7344@gmail.com)
+```ts
+const sujith = {
+  role:      "Full-Stack Developer",
+  location:  "India 🇮🇳  (open to remote 🌍)",
+  education: "MCA · NMAM Institute of Technology, Nitte University (2025)",
+  stack:     ["React", "Next.js", "Node.js", "MongoDB", "Python"],
+  currently: {
+    building: "AI voice agent experiences with real-time audio + LLMs",
+    learning: ["Next.js deep-dives", "ML integrations", "Realtime systems"],
+  },
+  lookingFor: "Collabs on MERN + AI projects",
+  askMeAbout: ["React", "Next.js", "REST APIs", "Design → Code"],
+  funFact:    "I can't decide if I'm a designer who codes or a coder who designs 🎨⚡",
+};
+```
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat-square&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat-square&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat-square&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=flat-square&logo=framer&logoColor=blue) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=flat-square&logo=blender&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)
+<br/>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=thesujith23&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=thesujith23&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=thesujith23&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)<br/>
-![](https://github-readme-activity-graph.vercel.app/graph?username=thesujith23&theme=react-dark&hide_border=true)
+## ⚡ Currently
 
-### 🏆 Trophies
-![](https://github-profile-trophy.vercel.app/?username=thesujith23&theme=onedark&no-frame=true&margin-w=8)
+| | |
+|---|---|
+| 🔭 **Building** | Full-stack apps with **Next.js, React & Node.js**, plus real-time **AI voice** features |
+| 🌱 **Learning** | **ML integration** & advanced Next.js patterns |
+| 👯 **Collaborating** | Open to **MERN + AI** projects, say hi! |
+| 💬 **Ask me about** | React · Next.js · REST APIs · UI engineering |
+| 📫 **Reach me** | [sujith7344@gmail.com](mailto:sujith7344@gmail.com) |
 
-### 🐍 Contribution Snake
+<br/>
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vite,figma&theme=dark" /><br/><br/>
+
+**Backend & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,mongodb,mysql&theme=dark" /><br/><br/>
+
+**AI / ML & Data**<br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv,pandas,numpy&theme=dark" /><br/><br/>
+
+**Tools & Creative**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,blender,framer,canva&theme=dark" />
+
+</div>
+
+<br/>
+
+## 🧩 How I Work
+
+```mermaid
+flowchart LR
+    A[💡 Idea] --> B[🎨 Design in Figma]
+    B --> C[⚛️ Build with React / Next.js]
+    C --> D[🔌 Wire up APIs & AI]
+    D --> E[🚀 Ship]
+    E --> A
+```
+
+<br/>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=thesujith23&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thesujith23&theme=radical&hide_border=true&layout=compact&bg_color=0d1117" />
+
+<img src="https://nirzak-streak-stats.vercel.app/?user=thesujith23&theme=radical&hide_border=true&background=0d1117" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=thesujith23&theme=react-dark&hide_border=true&bg_color=0d1117&color=a78bfa&line=6c63ff&point=ffffff" width="100%"/>
+
+</div>
+
+<br/>
+
+## 🏆 Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=thesujith23&theme=onedark&no-frame=true&no-bg=true&margin-w=8" />
+
+</div>
+
+<br/>
+
+## 🐍 Contribution Snake
+
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thesujith23/thesujith23/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thesujith23/thesujith23/output/github-contribution-grid-snake.svg" />
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/thesujith23/thesujith23/output/github-contribution-grid-snake.svg" />
 </picture>
-
-> ⚙️ The workflow is already configured in `.github/workflows/snake.yml`. It runs every 12 hours and can also be started manually from the **Actions** tab; the workflow declares the `contents: write` permission needed to publish the generated SVGs.
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://visitcount.itsvg.in/api?id=thesujith23&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 </div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br/>
+
+<div align="center">
+
+### ✍️ Dev Wisdom
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+
+<br/>
+
+**Got an idea? Let's build it together.** 🚀
+
+<a href="mailto:sujith7344@gmail.com"><img src="https://img.shields.io/badge/LET'S%20TALK-6C63FF?style=for-the-badge&logo=maildotru&logoColor=white"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,6,20&height=120&section=footer" width="100%"/>
+
+</div>
