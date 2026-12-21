@@ -38,7 +38,7 @@
 ## 🧰 Tech Stack
 
 <div align="center">
-  <img src="stack.svg" width="100%" alt="Tech stack, animated skill tiles" />
+  <img src="stack (1).svg" width="100%" alt="Tech stack, animated skill tiles" />
 </div>
 
 <br/>
