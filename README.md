@@ -45,14 +45,9 @@
 
 ## 🧩 How I Work
 
-```mermaid
-flowchart LR
-    A[💡 Idea] --> B[🎨 Design in Figma]
-    B --> C[⚛️ Build with React / Next.js]
-    C --> D[🔌 Wire up APIs & AI]
-    D --> E[🚀 Ship]
-    E --> A
-```
+<div align="center">
+  <img src="assets/workflow.svg" width="100%" alt="My workflow: explore, AI skills, plan, build, update, improve, repeat" />
+</div>
 
 <br/>
 
