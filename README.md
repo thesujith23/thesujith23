@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,6,20&height=240&section=header&text=SUJITH%20S&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Builder%20%C2%B7%20Design-minded%20Coder&descSize=18&descAlignY=60" width="100%"/>
 
 <a href="https://github.com/thesujith23">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=%3E+building+things+for+the+web+%E2%9A%A1;%3E+shipping+AI+%26+voice+agent+experiences+%F0%9F%8E%99%EF%B8%8F;%3E+turning+Figma+frames+into+real+products+%F0%9F%8E%A8;%3E+always+learning+something+new+%F0%9F%8C%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&height=30&lines=%3E+building+things+for+the+web+%E2%9A%A1;%3E+shipping+AI+%26+voice+agent+experiences+%F0%9F%8E%99%EF%B8%8F;%3E+turning+Figma+frames+into+real+products+%F0%9F%8E%A8;%3E+always+learning+something+new+%F0%9F%8C%B1" alt="Typing SVG" />
 </a>
 
 <br/>
