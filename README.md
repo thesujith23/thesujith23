@@ -22,7 +22,7 @@
 ## ✨ About Me
 
 <div align="center">
-  <img src="assets/about.svg" width="100%" alt="About Sujith, animated terminal" />
+  <img src="about.svg" width="100%" alt="About Sujith, animated terminal" />
 </div>
 
 <br/>
@@ -30,7 +30,7 @@
 ## 🧠 Currently
 
 <div align="center">
-  <img src="assets/currently.svg" width="100%" alt="Currently building and learning AI" />
+  <img src="currently.svg" width="100%" alt="Currently building and learning AI" />
 </div>
 
 <br/>
@@ -38,7 +38,7 @@
 ## 🧰 Tech Stack
 
 <div align="center">
-  <img src="assets/stack.svg" width="100%" alt="Tech stack, animated skill tiles" />
+  <img src="stack.svg" width="100%" alt="Tech stack, animated skill tiles" />
 </div>
 
 <br/>
@@ -46,7 +46,7 @@
 ## 🧩 How I Work
 
 <div align="center">
-  <img src="assets/workflow.svg" width="100%" alt="My workflow: explore, AI skills, plan, build, update, improve, repeat" />
+  <img src="workflow.svg" width="100%" alt="My workflow: explore, AI skills, plan, build, update, improve, repeat" />
 </div>
 
 <br/>
